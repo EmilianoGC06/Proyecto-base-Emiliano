@@ -27,6 +27,8 @@ class Avanzadas:
     def raizCuadrada(self):
         if self.num1 >= 0:
             raiz = self.num1 ** 0.5
-            print(f"La raíz cuadrada de {self.num1} es = {raiz}")
+            print("La raíz cuadrada de "+str(self.num1)+" es = "+ str(raiz))
         else:
             print("No se puede calcular la raíz cuadrada de un negativo")
+            
+            
